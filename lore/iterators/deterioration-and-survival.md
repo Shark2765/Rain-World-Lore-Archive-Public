@@ -16,7 +16,7 @@ A case-based reference, not a universal damage progression or resurrection rule.
 1. **Canon, records [IT-04, IT-05, IT-19]:** Pebbles pursued personal release, and forceful interruption took place near an exceptionally demanding experiment. He blamed Moon. Suns expresses guilt and worries about overreach. The surviving records do not provide an objective experiment log or make Moon solely responsible.
 2. **Canon, Downpour [IT-15, IT-19]:** Rot cysts spread/move at known sites; developer commentary links late deterioration to Rot reaching facility-wide water conduits and physical loss of parts of Memory Conflux. Reports of hostile organisms and local structural effects are not a proof that every mutation becomes contagious or that every Rot manifestation across DLC is identical.
 3. **Canon [IT-13]:** Late Pebbles's cell powers the rail and pumps that flush decay. Removing it initiates wider shutdown; he explicitly expects to decline rather than to disappear instantaneously. He asks that it be taken to Moon. The lasting effects of guilt, benevolence and conflicting duties should not be replaced with a moral verdict in a setting brief.
-4. **Unresolved:** No general cure, no universal boundary between irreversible mind death and catastrophic structural loss, and no proof that every Rot symptom can be reversed with clean water or power.
+4. **Unresolved:** No general cure is established by these records, no universal boundary between irreversible mind death and catastrophic structural loss, and no proof that every Rot symptom can be reversed with clean water or power.
 
 ## Cross-case interpretation and RPG relevance
 

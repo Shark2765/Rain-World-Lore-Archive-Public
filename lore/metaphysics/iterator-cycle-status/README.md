@@ -33,3 +33,5 @@ Preserve the campaign's selected recurrence model. A special, constituents-only 
 | [Sources and handoff](sources-and-handoff.md) | Reproducible locators, examined coverage, negative searches, retrieval limits, narrow archive recommendations and LA-05/06/08 integration notes. |
 
 **Repository scope:** baseline `c8cb2198f4ef779ff11220ea8918af6997b1a258`; branch `lore-13-iterator-cycle-status`; exactly these four documents within `lore/metaphysics/iterator-cycle-status/`. Existing records and other commissions are preserved. This publication does not merge into main or modify the permanent GM prompt.
+
+**Optional LA-15 development.** For possible composite release, compare [W05](../../creative-expansion/la-15h-metaphysical-sciences/worked-discoveries-and-achievements.md) and [GP5](../../creative-expansion/la-15h-metaphysical-sciences/great-problem-and-beyond.md). The latter adds a separability premise beyond recovery or participation.

@@ -42,3 +42,5 @@ Ordinary local continuity can hold names, practices, memories, disagreements, ma
 For original examples, first establish the required era, local presence and physical circumstances in the campaign. Names are retrieval labels, not a new map. An unplaced option, historical record and current resident are never interchangeable.
 
 The completion report (private reference) records scope, verified revisions and remaining limits. Shared navigation and any later incorporation belong to 13E.
+
+**Optional LA-15 development.** Follow [cultural change](../../creative-expansion/la-15f-civilization-and-cultural-development/non-creator-societies-and-cultural-change.md) into [local institutions](../../creative-expansion/la-15g-political-and-economic-development/sovereignty-and-institutional-architectures.md). Attested practices leave advanced societies and other historical trajectories open.

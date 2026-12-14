@@ -22,3 +22,5 @@ Relationships are more dependable than map size. Named game rooms are not physic
 ## RPG relevance
 
 Build later districts out of catchment and clean intake, altitude and weather, outfalls, diverse habitats, and high versus low transport routes. If pre-departure, consider transit and responsible settlers; if later, consider exposed works and different occupants. Decide adjacency and survey abstractions later, without hardcoded travel times. World scale, most facility locations, historic climate outside the local region and basin quantities are not known.
+
+**Optional LA-15 development.** Use [regional examples](../creative-expansion/la-15e-planetary-and-environmental-sciences/planetary-geography-and-wider-world.md) or [survey results](../creative-expansion/la-15e-planetary-and-environmental-sciences/worked-discoveries-and-projects.md) for a new destination without fixing the planetary map.

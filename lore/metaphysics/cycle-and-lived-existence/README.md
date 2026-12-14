@@ -52,3 +52,5 @@ This supplement belongs alongside [Iterator portrayal](../../../gm-reference/ite
 ## Integrated Iterator default
 
 [LA-13](../iterator-cycle-status/README.md) strengthens the participation default through Moon's Outskirts mantra and other direct testimony. Retain all four original recurrence models. Different constituent and collective recurrence, conditional participation or whole-person exemption require extra original assumptions; do not treat these as canon. A missing return site does not itself demonstrate exemption. See [active synthesis](../../integration-la-05-13.md#the-cycle-and-iterator-participation).
+
+**Optional LA-15 development.** [Recurrence architectures](../../creative-expansion/la-15h-metaphysical-sciences/recurrence-architectures-and-continuity.md) distinguish timing, ecology, witness relationships and incompatible claims about histories.

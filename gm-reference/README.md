@@ -8,6 +8,7 @@ This is a selective setting reference, not a campaign prompt, rules engine or pr
 | Puppet or chamber design, Overseers, Inspectors, experimental interface technology | [LA-14 interface reference](../lore/technology/iterator-interfaces/README.md); [LA-14B engineering](../lore/creative-expansion/iterator-engineering/README.md) for original models |
 | Ancient people, ordinary institutions, places, creature encounters and local change | [People and places](people-and-places.md) |
 | A new idea, an investigation, biological engineering, building or repairing an unfamiliar thing | [Inquiry and invention](inquiry-and-invention.md) |
+| A player wants to build, discover, negotiate or change a way of life | [LA-15 questions and consequences](../lore/creative-expansion/la-15-integration.md). Start with one worked example and decide who knows about it. |
 | Earlier/later events, B/D/W variants, extraordinary encounters, uncertain lore and spoilers | [Continuity and knowledge](continuity-and-knowledge.md) |
 
 For ambitious original science, fabrication and living design, use the [LA-02 creative expansion](../lore/creative-expansion/README.md). The inventions and models are optional local possibilities, not automatic capabilities or new canon. Retrieve by the actual intention rather than reading every creative page.

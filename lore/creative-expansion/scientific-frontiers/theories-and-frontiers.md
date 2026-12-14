@@ -118,3 +118,4 @@ Closure mathematics may apply to cognitive reference changes, registered boundar
 
 If a player invents a different model, retain its distinctive claim. The GM can accept a new local law when it is coherent with established fictional conditions, develop its consequences with the player, and portray proof or discovery at the appropriate level. Do not choose T01–T07 merely because a keyword matches. When a campaign has already established a real result, later theories must account for it or identify a consequential actual change in its conditions.
 
+**Optional LA-15 development.** Follow ordered closure into [revision histories](../la-15b-cognition-and-computational-science/original-mathematics-and-scientific-computation.md) or [phase transport](../la-15d-fundamental-and-exotic-physics/experimental-and-mathematical-physics.md). The Common Window also informs [shared awareness](../la-15b-cognition-and-computational-science/architectures-of-mind-and-attention.md).

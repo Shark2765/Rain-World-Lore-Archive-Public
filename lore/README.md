@@ -27,6 +27,10 @@ Read the [six domain libraries](transcript-expansion/README.md), [topic map](tra
 
 Use the [creative library](creative-expansion/README.md) for original scientific frontiers, engineering and invention, and biological engineering. These are optional local setting premises and worked successes, not new canon evidence or a mandatory technology progression.
 
+## Grand Creative Expansion (LA-15)
+
+[Choose a question](creative-expansion/la-15-integration.md) across eight libraries, from renewing an inhabited superstructure to recognizing a returning neighbor. The [setting handoff](creative-expansion/la-15-setting-handoff.md) distinguishes owner direction from open choices. Use the [commission records](creative-expansion/la-15-sources.md) to trace original work.
+
 ## Accepted research expansion (LA-05–LA-13)
 
 [Current integration synthesis](integration-la-05-13.md) resolves the overlapping claims and assumptions. Original source handoffs preserve their research histories.

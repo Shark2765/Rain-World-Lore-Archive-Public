@@ -60,3 +60,5 @@ The table is **RPG-original analytical organization**, not a diagnostic scale. F
 ## Reuse and boundary
 
 These families can combine: a provenance inquiry may reveal that a supposed memory recovery was an old report, while a dependency study may show why that report became readable. Such combinations create new questions, not a compulsory sequence. Actual research and retained methods follow [inquiry methods](inquiry-methods.md); individual identity and the player's convictions remain open. Detailed extraordinary interfaces are a **future 13C dependency**, not an assumed device catalogue or already delivered file.
+
+**Optional LA-15 development.** Compare [recovered knowledge](../creative-expansion/la-15b-cognition-and-computational-science/memory-knowledge-and-continuity.md) with [competing criteria of identity](../creative-expansion/la-15h-metaphysical-sciences/karma-personhood-and-consciousness.md) before interpreting a repaired bank.

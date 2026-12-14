@@ -16,3 +16,5 @@ For a particular unfamiliar interface or extraordinary technology, retrieve the 
 ## RPG relevance
 
 These sources support looking for a drawing, rerouting deliveries, restoring an isolated service, recovering a readable memory, or identifying where a community lost power. Later work must choose what can be tested or repaired remotely, what actually requires a mobile body, who can fabricate a replacement, and which resources exist in a given era. Do not fill gaps with real-world scientific explanations or a preapproved tech tree.
+
+**Optional LA-15 development.** Trace a replacement part from [stock and foundry](../creative-expansion/la-15a-superstructures-and-industrial-engineering/materials-manufacturing-and-industrial-economy.md) to [regional transport](../creative-expansion/la-15a-superstructures-and-industrial-engineering/transport-megaconstruction-and-civic-works.md).

@@ -16,3 +16,5 @@ This is the expanded Commission 02A reference. Start with an organism, failure m
 | Design links, subject coverage and limits | [Dependencies and Phases 03–06](synthesis/dependencies-and-handoff.md) · [Coverage register](coverage.md) · [Biological uncertainties](uncertainties.md) |
 
 The [Phase 02 ecology primer](ecology.md) remains a short orientation. Regional maps, general facility architecture and main continuity notes remain in the existing lore library. This reference adds biological detail without deciding future campaign rules.
+
+**Optional LA-15 development.** For original [ecological systems](../creative-expansion/la-15c-living-engineering-and-ecology/ecological-systems-and-dynamics.md) and [living designs](../creative-expansion/la-15c-living-engineering-and-ecology/foundations-of-living-design.md), track both the habitat and the individual’s developing agency.
