@@ -196,3 +196,7 @@ Use the [LA-04 local source register](technology/citizen-id-drones/sources-and-h
 - LA-11: [Warfare and cyclic conflict source register](civilization/warfare-and-cyclic-conflict/sources-and-handoff.md)
 - LA-12: [Void Fluid and exotic physics source register](science/void-fluid-and-exotic-physics/sources-and-handoff.md)
 - LA-13: [Iterator Cycle participation source register](metaphysics/iterator-cycle-status/sources-and-handoff.md)
+
+## LA-14 — Iterator interface sources
+
+Use the [LA-14 method guide](technology/iterator-interfaces/sources-and-method.md) for scope and the local `LA14-P`, `LA14-C`, `LA14-O`, `LA14-I` and `LA14-S` ledgers for puppet, chamber, Overseer, Inspector and shared anchors. LA-14B is a [creative expansion](creative-expansion/iterator-engineering/README.md), not independent corroboration of those sources; its proposed mechanisms and historical models remain original.

@@ -4,7 +4,7 @@
 
 For deeper evidence on tissue, water flow, chemistry, support functions and the puppet, use [Iterator physiology](../biology/iterator-physiology/physiology-and-circulation.md). This page owns general facility layout and technical infrastructure.
 
-**Reading rule:** “Moon” and “Pebbles” name case studies. A visible room proves a location in that portrayal, not common dimensions, room counts, or an engineering specification. References in the [source register](../source-register.md).
+**Reading rule:** “Moon” and “Pebbles” name case studies. A visible room proves a location in that portrayal, not common dimensions, room counts, or an engineering specification. References in the [source register](../source-register.md). The later [LA-14 chamber comparison](../technology/iterator-interfaces/chamber-architecture.md) finds closely matching modular shells, tiled linings, chamfered geometry and articulated support arrangements in functional Moon and Pebbles. This is strong evidence for an ordinary construction convention; the overhead access arrangement differs, and the evidence does not establish identical dimensions or universal interchangeability.
 
 ## Geographical organization
 

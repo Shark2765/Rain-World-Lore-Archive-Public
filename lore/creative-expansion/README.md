@@ -7,6 +7,7 @@ This optional creative library supplements the [standalone GM reference](../../g
 | Develop a new theory, scientific discipline, mathematical proof, fundamental discovery or intellectual collaboration | [Scientific frontiers (LA-02A)](scientific-frontiers/README.md) |
 | Invent or manufacture a device, develop new material technology, build or extend an installation, undertake a large infrastructure project | [Engineering and invention (LA-02B)](engineering-invention/README.md) |
 | Design a novel organism, living material, computational tissue, artificial embodiment or living facility | [Biological engineering (LA-02C)](biological-engineering/README.md) |
+| Develop bio-photonic fields, mycelial networks, remote bodies, extraordinary transit or Iterator-origin technology | [Iterator engineering (LA-14B)](iterator-engineering/README.md) |
 
 ## Combining domains
 
@@ -27,3 +28,7 @@ Pinned LA-01 baseline: `f447a116b91b8e736b915c58e409e2a7763ff20a`. The superviso
 | LA-02C | `1ac7d3e9594c6e65d7f6bf39b030a7c9f5d58f1f` | [Biology sources and handoff](biological-engineering/sources-and-handoff.md) |
 
 This is a bounded creative expansion: seven scientific disciplines and worked discovery programs, five worked engineering projects, twelve original living designs and four worked biological projects. No further transcript research, external source verification, executable mechanics, tests, or campaign initialization was commissioned. Original models are alternatives where incompatible. An independent artificial Iterator mind and other unlisted inventions remain open to coherent original development, not automatic capabilities or prohibited ideas. Live narrative deployment and the permanent GM prompt remain subsequent work.
+
+## LA-14B — Iterator engineering
+
+[LA-14B](iterator-engineering/README.md) builds on [LA-14 interface evidence](../technology/iterator-interfaces/README.md). It owns its proposed bio-photonic and mycelial disciplines, alternative envelope and transit laws, original devices and historical interpretations. Select compatible local premises; do not import a fictional law or illustrative operating parameter as universal canon. LA-02's accepted inputs and original scope remain unchanged.
