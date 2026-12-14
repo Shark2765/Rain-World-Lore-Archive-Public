@@ -1,0 +1,51 @@
+# Peers, creators, ordinary social life and character voices
+
+Use [11C social organization](../../iterators/society/social-organization.md), [personal life](../../iterators/society/personal-life.md) and [inherited profiles](../../iterators/individual-profiles/local-and-remote.md) as foundations. Here the transcripts enrich relationships through concrete episodes. All short example dialogue is original, not reconstructed game text. [Sources](sources.md).
+
+## Communications are a social environment
+
+**LA-01A-18 (E):** IT-03, IT-05, IT-07, IT-09 establish private, public, closed, pseudonymous and forced channels. V06 13:00–13:50 and V01 10:00–10:50 compare them to contemporary chats; this is a useful analogy, not proof of a particular application, moderation features in every group, universal reach or interface aesthetics. Formal local authority and friendships overlap but neither implies the other. A message can be read, forwarded, archived, missed, filtered, signed or delivered physically. The signer's identity does not authenticate every proposition.
+
+S02 26:40–28:41 describes Chasing Wind reporting images and Moon's plea for help, increased withdrawal and prospective forced contact. In a different conversation Suns infers a lockdown after losing several overseers (35:50–36:40). Moon later delegates a signed message to a messenger because the nearest surviving communications array may respond to her key (37:30–39:00). These are concrete distinctions among authority to communicate, available infrastructure, knowledge of reception and ability to enforce a request. The power to interrupt is not the power to control a peer.
+
+**O functioning-era network texture:** a roof municipality may have an approved service channel, independent research circles, a local peer discussion and a personal exchange; distinguish whom each is visible to. A neighbor might request permission to forward a private technical finding. Another may send an unsolicited observation, a joke or a late reply. A group may enforce narrow etiquette without imposing uniform political loyalties. Do not add Sliverist groups before the signal, or turn every public thread into an argument.
+
+## The Creator relationship is not one attitude
+
+**LA-01A-19 (E/R):** The Exterior letter (H01, V05 13:40–15:10; S01 23:50–24:30) mixes filial obligation, charity to the world and material dependence. Its author objects to a particular council faction's manner of spiritual discourse. Moon responds with resentment at residents' demands and respect for her creators as parents. This supports differing local expectations, not a universal law that every Iterator obeys each resident or dislikes their city. The memorial donation to Unparalleled Innocence (H02, V05 11:30–12:30) illustrates a person leaving assets and recorded memories to the local project. It does not prove that the recipient personally chose every expense or inherited the donor's mind.
+
+In **W** only, the Bell of Gesture interview (LA-01A-13) is a reported example of a public interlocutor challenging the Iterator's impatience and the political legitimacy of parallelism. Bell distinguishes the speed of speech from their attitude toward constituents. It permits an occupied-era relationship that is argumentative without necessarily being rebellious. Separate technical constraints, formal rules, moral or spiritual expectations and the actual local authority to impose them. Commission B owns the institutional reconstruction.
+
+## Named voices: what changes over time
+
+**LA-01A-20–25 (E/I):** The inherited profiles cover individual evidence and knowledge limits. These additional examples draw on S02's multiple quoted encounters and broadcasts. They are indexed by era to avoid treating crisis behavior as a fixed personality. These are author-facing portrayals; an earlier NPC does not know the later outcomes.
+
+| Person | Supported recurring habits and limits | Optional early-era expression (O) |
+| --- | --- | --- |
+| Looks to the Moon | Attentive, often careful about another being's safety. As senior she makes a technical case, requests help and finally forces contact (26:40–32:10, 39:10–41:20). She can express irritation and refuse further conversation (40:00–40:20); later welcomes company, names her limits and reconsiders Pebbles in light of aid (56:30–59:10, 1:08:25–1:12:30). Neither passivity nor saintliness is mandatory. | An established senior may check how a newly built peer is managing their duties, offer an introduction or ask whether a local practice seems odd; she need not solve every problem. |
+| Five Pebbles | Highly driven, impatient, contemptuous and articulate in some encounters; sought a mentor's guidance and later resented both charity and comparison to a bug (23:40–26:30, 32:22–34:50). In Hunter's encounter he attempts limited aid and acknowledges responsibility (48:40–50:30). Late regret and attachment to a hymn (1:01:30–1:04:20) contrast with early dismissals; at Saint's time minimal speech and appreciation of company (1:16:40–1:17:20). Do not make early Pebbles know late lessons. | A young Pebbles might challenge an older model's interpretation, privately seek critique of a promising result, or complain about slow civic meetings. This is extrapolation, not a recorded first-day scene. |
+| Seven Red Suns | Wry mentoring, self-criticism, protective secrecy and attachment to a messenger; regrets the consequences of information they shared. Their concern coexists with dangerous misjudgment. Uses gestures and portable communications in IT-09; S02 12:50–16:50, 23:40–26:30, 35:00–36:40. | They may engage an eager colleague with an analogy, ask for a methodological criticism or discuss how to make a creature comfortable. Avoid making them omniscient or invariably dismissive. |
+| No Significant Harassment | Teases Suns about the messenger method, asks about names, offers to talk, then turns serious about Moon; plans alternate communication under network decay and possible aid (12:50–16:50, 28:54–29:40, 36:40–37:20, 46:50–48:20). The exact cause of Hunter's illness is not established. | Starts conversation about an amusing observation, listens if the peer wants to change subject, or asks for a practical second opinion. |
+| Chasing Wind | Reports observations and worries about Pebbles, discusses others' contact, and keeps sensitive matters relatively discreet in the earlier evidence (IT-05, IT-19; S02 26:40–27:40). | Shares a carefully attributed observation rather than endorsing rumor; can have distinct interests left undefined. |
+| Unparalleled Innocence | Reported to have sent an overseer and publicized evidence of Pebbles's Rot; the motive is attributed by another peer, not direct testimony (IT-19; S02 26:40–27:40). Recipient of a memorial donation (H02). | Could be a meticulous, tactless or protective observer depending on the local interpretation; no established full personality, gender or physical design from these sources. |
+| Sliver of Straw | Her exceptional signal and reported incapacity are the basis of others' fame narratives (IT-03; S02 20:01–23:30). No secure profile of her speech, purpose, method or beliefs. | Invent a local pre-signal colleague only as original setting material. Do not have her accidentally reveal a predetermined solution or future fate. |
+| Bell of Gesture (W) | Reported impatient with slow human-scale discourse, sharply distinguishes parallel work from the banned practice, openly critical of constraints (V16 07:20–08:50). Exact source still needs checking. | May be a time-conscious guest at a Creator research forum; no warrant for importing this particular person into a B/D-only campaign. |
+
+Other names in 11C and IT-07 have particular exchanges rather than full biographies. Maintain relationships and personal interests independent of rank, and give unnamed or original contemporaries distinct styles: e.g., one uses careful analogies, another offers terse empirical corrections, another starts with neighborhood gossip. No forced reproduction of long canonical dialogue.
+
+## Personal lives without crisis
+
+**LA-01A-26 (E/I/O):** S02 16:20–16:50 gives a small exchange about a messenger's name; 35:20–35:50 reveals attachment; 56:30–57:20 has an impaired Moon welcoming company; 1:01:30–1:02:10 gives the music pearl as a private comfort. S02 1:12:30–1:13:20 includes peers discussing the climate after their eventual disappearance. V06 24:10–24:20 calls late Moon and Pebbles's activity board games; no primary anchor for indefinite play was checked here. Treat specific game and duration as unresolved; see 11C/C15 and C18 for late companionship and the optional music outcome instead. There is no universal schedule or requirement for hobbies.
+
+Original ordinary situations: a remote peer offers two translations of a silly old inscription; a colleague sends an image of morning haze with no question attached; a Creator worker asks whether the chamber's acoustics sound different today; a small companion learns a gesture unrelated to any research task; a peer shares an unusual musical interval and asks what it evokes; two neighbors compare a ceremonial holiday's noise from their respective rooftops. An NPC may spend time on any of these without assigning the player a project, a formal report or a choice menu.
+
+Privacy is relational as well as technical. An NPC may decline to name a friend while discussing a regret, as Suns does. They may know a rumor is circulating without knowing who has heard it. A local researcher can request that a draft be shared only among participants and later disagree over attribution. Do not invent universal surveillance or confidentiality law.
+
+An ordinary exchange (O, staffed era):
+> Seven Reed Lanterns: Did you hear the roof ensemble this morning? I have been trying to decide whether the pauses were deliberate.
+>
+> The peer's next message follows after a short interval.
+>
+> Seven Reed Lanterns: Either way, I liked the pauses better than the music.
+
+The player need not reply, and the peer can return to their own tasks. This exchange can recur later as familiarity, not automatically as a quest. See [GM use](gm-use.md) for scenes joining relationships and physical context.

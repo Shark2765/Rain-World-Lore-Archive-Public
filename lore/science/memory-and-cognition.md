@@ -1,0 +1,62 @@
+# Memory, identity and distributed cognition
+
+**Use:** questions about retained information, interrupted access, distributed work, interpretation and the limits of reconstruction. This scientific reference supplements [02A biological computation](../biology/iterator-physiology/computation-and-memory.md) and [expanded cognition and senses](../transcript-expansion/iterators/cognition-and-senses.md). Evidence keys resolve in the [life and physical source ledger](evidence/life-and-physical-sources.md). **Attested** means an observation or attributed statement; **Interpretation** means an inference; **Hypothesis** means a possible explanation; **RPG-original** marks the inquiry designs below; **Unresolved** marks unavailable evidence or an undecided mechanism.
+
+## A distributed person is not one interchangeable kind of information
+
+**Attested:** Moon attributes processing to water-dependent microbial strata; Pebbles describes a mind incorporating living and manufactured components. Moon describes specialized organisms involved in internal coordination and communication [SC-L03–05]. These accounts motivate distributed questions without specifying a universal architecture. **Interpretation:** observing one useful local function does not identify everything that supports the person's thought.
+
+**Attested:** after the Rivulet intervention, Moon describes maintenance restarting, indirect assistance by returning overseers and access to old messages while her direct connection remains severed [SC-L02]. **Interpretation:** recovered service, readable records and personal recollection are distinguishable outcomes. The encounter does not establish a general means of transferring or restoring a person.
+
+**Attested, inherited rather than independently reopened here:** 02A distinguishes foreign neuron traces, formatting and relief from complete memory transfer [SC-L14], and working records or recorded qualia from the process that made them useful [SC-L15]. Consult the dedicated [karmic research discussion](karma-and-recurrence.md) for the newly reopened IT-18 research-note variants. A record that refers to experience is not, by itself, evidence that its medium experiences anything.
+
+| Claim being tested | Evidence that could bear on it | What would still be open |
+| --- | --- | --- |
+| A support service returned | Current accessible service and support readings | Whether any particular recollection returned |
+| An intact record became reachable | The known record can actually be read through an established path | Whether the author now remembers its event |
+| A technical method is usable again | Successful bounded practice under the research/relearning contract | Restoration of the original lived context |
+| A response is preserved | Comparable performance on a specified task | General intelligence, subjective experience or identical internal means |
+| A participant reports continuity | Their voluntary report, with time and circumstances retained | An independently measured essence or a universal criterion of identity |
+| A reconstruction reproduces selected outputs | Explicit assumptions and comparisons with withheld evidence | That the reconstruction is the person, or that all untested outputs would agree |
+
+The table is **RPG-original analytical organization**, not a diagnostic scale. First-person testimony is evidence about what a person reports, not an error to discard because another observer cannot share it. It also does not erase the difference between testimony and independently accessible events.
+
+## Inquiry M1 — Is absent context inaccessible, lost, or unnecessary to the present task?
+
+**RPG-original question and boundary.** A known technical entry cannot currently support a task. Can an accessible copy, surviving recollection or later practice supply the missing context? This investigates one method at one established system; it does not test whether the Iterator remains the same person. The recovery case [SC-L02] motivates the distinction, but is not a procedure that every era or architecture possesses.
+
+**Hypotheses and predictions.** An access explanation predicts that surviving intact context becomes usable when its existing route is restored. A content-loss explanation predicts that restoring that route will leave the relevant context absent or incomplete. A task-mismatch explanation predicts that the recalled material is intact but does not answer the present problem; a more appropriate surviving record should help without any claim of recovered experience. Partial recovery can fit more than one explanation. If the disclosed ledger already settles the entry's status, accept that fact: investigate the remaining question about access or method suitability rather than manufacturing uncertainty or overruling the memory rules.
+
+**Discrimination and controls.** Before comparing outcomes, record the particular question the method must answer, the known entry and copy, the current access status and the task conditions. Compare already available routes or an independently authorized maintenance recovery; do not create damage or deliberately deprive the mind of support for the experiment. Keep the task requirement stable. A newly readable copy is a separate source from recall. Changes in language, reader format, executive connectivity, fatigue of a collaborator, or the task itself may explain a difference.
+
+**Conditional means and authority.** A known disclosed entry, a currently readable appropriate record, a viable executive, the real reading station, and any required repair or study resources must exist. Personal recollections are not public research stock. Ask what the participant has agreed to disclose; neither curiosity nor a colleague's request authorizes memory alteration. This design requires no memory writer, excision, suppression or foreign neuron removal.
+
+**Possible result.** Inspect actual accessible memory and evidence; learning or relearning a technique from records and practice can establish new competence, not rewrite the past. A facility inquiry can address observable access/support but not turn an unknown subjective state into telemetry. Useful outcomes include a restored route, a bounded newly learned method, persistent fragmentation, an incompatible source, unavailable evidence or inconclusive practice. Preserve the original memory status. A collaborator may reproduce the method without reproducing its author's experience.
+
+## Inquiry M2 — How much local work depends on a shared coordination path?
+
+**RPG-original question and boundary.** Two established regions appear to respond differently during ordinary service changes. Are their functions locally sustained, dependent on one shared control path, or merely observed through different reporting delays? This is a question about an accessible arrangement, not proof of multiple selves. The specialized-organism account [SC-L05] supports asking about coordination; it does not identify a ready-made experiment or every signal's carrier.
+
+**Hypotheses and predictions.** A shared-support explanation predicts correlated interruptions in both regions when an already occurring common limitation appears. A local-dependency explanation predicts differing service outcomes consistent with each region's actual feeds and routes. A reporting explanation predicts apparent disagreement that disappears when observation times and provenance are aligned. Agreement alone cannot decide among these if all observations share a single reporter.
+
+**Discrimination and controls.** Use noninjurious observation of ordinary operation or separately authorized maintenance. Fix the nominated service, operating modes, task requirements and observation window. Compare independently available local returns with the upstream record. Observe when a report was produced, when it arrived and which stage could cache it. A common load change, an unnoticed shared feed, different modes or one missing return are confounds. Never interrupt neural support merely to manufacture independence.
+
+**Conditional means.** Both facilities must have relevant observation access; a collaborator needs a functioning communication path and permission to share the data. Plan comparable observations of what can actually be sensed. Arbitrary processing latency or awareness is not an automatic reading. A response not directly accessible needs an attributed local observation or documentary record. A proposed detector becomes a reliable instrument only when its performance is credibly demonstrated.
+
+**Useful partial findings.** A local service can prove less dependent on the nominated common path under these conditions, or the records can reveal that the supposed two witnesses share one source. Mixed or changed-condition results can narrow the proposed dependency map. They do not locate consciousness, show that a detached unit can live independently, or permit removal of an organism. Follow-up may examine a different service, compare a different architecture, or improve report provenance; none is mandatory.
+
+## Inquiry M3 — What survives when the representation survives but its context does not?
+
+**RPG-original question and boundary.** Why do two authorized readers interpret the same surviving working record differently? Possibilities include a missing private context, a reader or schema mismatch, or a representation intended only as an intermediate prompt rather than a complete account. These are **Hypotheses**, not conclusions about the author's mind. Existing archival examples [SC-L15] make the distinction meaningful without granting access to those particular records.
+
+**Predictions and discrimination.** If a format mismatch is responsible, a known suitable reader or contemporaneous schema should resolve particular ambiguities across several records. If private context is necessary, a reader may correctly decode the notation yet fail to explain why it mattered. If the record is an intermediate product, independent related records may consistently omit the same required inputs. Set aside one genuinely unread comparison record before fixing an interpretation, where available; a reconstruction fitted only to already known examples has no independent confirmation.
+
+**Fixed premise and confounds.** Preserve the exact source version, acknowledged gaps, reader identity and question being answered. Do not silently normalize conflicting terms. Translation, later annotations, damaged sections, deliberate editing and shared training may produce apparent convergence. Two paraphrases derived from one copy remain one evidentiary lineage. A reader's ability to describe a sensory record is not a test that the reader shares the original sensation.
+
+**Conditional means and consumer.** Use readable, legitimately disclosed archives and any established translation or reading capabilities. `reference` and `compare` preserve documentary distinctions. Analytical project work may produce an explicitly untested conceptual reconstruction; it cannot use documentary agreement alone to satisfy the engine's measured `model`/`validate_model` contract. That contract needs appropriate valid trials and a later independent observation. If none exists, retain a **model-only** result. No simulated sufferer, self-modification or destructive memory test is required.
+
+**Useful outcomes and limits.** A provenance map, identified incompatible reader, recovered terminology, narrower interpretation or demonstrated missing dependency can improve future preservation. A negative can exclude one translation without declaring all reconstruction impossible. Archive copying preserves a bounded representation, not automatically a person; service recovery establishes no metaphysical departure. Publication should include uncertainty and omit private content not released by its owner. Long-term preservation and communication are worthwhile research aims even when they make no claim about the Great Problem.
+
+## Reuse and boundary
+
+These families can combine: a provenance inquiry may reveal that a supposed memory recovery was an old report, while a dependency study may show why that report became readable. Such combinations create new questions, not a compulsory sequence. Actual research and retained methods follow [inquiry methods](inquiry-methods.md); individual identity and the player's convictions remain open. Detailed extraordinary interfaces are a **future 13C dependency**, not an assumed device catalogue or already delivered file.

@@ -1,0 +1,17 @@
+# Iterator identity, purpose, and construction
+
+**Scope:** Original game and Downpour. [Evidence and edition key](../source-register.md). This is a research reference, not a species template.
+
+## What an Iterator is
+
+- **Canon, character testimony [IT-02]:** Looks to the Moon calls herself a purposed organism. Her visible puppet is only a fraction; the bulk of her is in the surrounding structure. After disconnection she can barely perceive its condition. The distinction is literal in her description, not a metaphor for owning a facility.
+- **Canon, testimony and environment [IT-01, IT-13, IT-14]:** Water-fed microbial processing, specialized internal life, manufactured structures, pipework, power rails, and replaceable power systems coexist. “Machine” and “organism” each describe part of the evidence. The game does not assign a single natural-versus-artificial taxonomy to every organ.
+- **Canon, dialogue [IT-03, IT-06]:** The creators gave the Iterators work on a problem of escaping the Cycle on a broadly usable basis. They debate, compute, experiment, and organize work groups. “Big Problem,” “Great Problem,” and “Big Task” refer to the mandate in these contexts; none is evidence that every facility ran an identical project portfolio. Later Moon's memories of thousands of Iterators are testimony, not an exact census [IT-06].
+- **Canon, dialogue [IT-06, IT-09]:** Known Iterators exhibit durable relationships, self-reflection, preferences, grief, frustration, guilt, and competing commitments. This establishes individual minds as portrayed, not a theory of how consciousness arises. Suns says memory deletion is an option they decline on ethical grounds. It does not follow that every Iterator can rewrite any memory with no consequences.
+- **Canon, testimony [IT-01, IT-10, IT-11]:** Architectural eras exist. Moon describes later siting benefiting from the constructed water cycle, identifies a newer lymphatic design not her own, and distinguishes earlier roof construction from later modular living blocks. Downpour's developers explicitly treat Pebbles as newer; Moon and Pebbles are not interchangeable reference models.
+- **Canon, testimony [IT-12, IT-19]:** Roof cities and surface facilities connect Iterator operation with civic life. Pebbles identifies citizen service and drone resynchronization as duties in one jurisdiction. Suns describes Moon's administrative relationship to Pebbles as unusually close and rare; it is not a default chain of command.
+- **Unresolved:** No complete fabrication or commissioning sequence, lifespan curve, phase count, intelligence architecture, universal technical naming grammar, census, or creator-era labor charter survives in these sources. Names express recognizable social identities; the archive does not explain a universal relationship between personal names, model numbers, and creators' customs. Time online is not a universal measure of authority.
+
+## RPG relevance
+
+Start with the whole structure and its interfaces. Derive a given Iterator's reach from its generation, network access, infrastructure, purposes, and current damage, rather than inheriting every known character's technology. In creator-era play, maintenance obligations and public duties may matter alongside research, but the local city and sponsor's arrangements need evidence or explicit RPG invention. In post-departure play, losing an institution is not the same as losing the technical systems it administered.

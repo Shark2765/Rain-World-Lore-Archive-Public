@@ -1,0 +1,39 @@
+# Local source register — 11C
+
+Access date 2026-12-10. E denotes directly attested material (including testimony as testimony); S interpretation; P uncertain reading; O original RPG content; U unresolved. C-prefixed IDs are local identifiers, not continuity labels. Developer commentary is marked dev. Game-authored text is primary content delivered through a community archive, not independent confirmation of claims. Paraphrases are used instead of reproducing transcripts. See the [inherited register](../../source-register.md) for its pinned English extraction, source IDs and exact variant cautions. This commission directly inspected the following rendered text entries, not the entire pinned raw extraction or installed game. Links are reproducible entry locators; archive version/build may vary.
+
+| Local ID | Lane / entry / source | Evidence and scope |
+| --- | --- | --- |
+| C01 | B [Shoreline pale yellow, Moon](https://rw-collection-index.github.io/SL_moon/LttM/) (IT-03, 18.txt) | E: Moon reports signal, three criteria, forensic simulations, rival theories and her own essay. U actual solution or cause. |
+| C02 | B [Sky Islands dark blue, Moon](https://rw-collection-index.github.io/SI_west/LttM/) (IT-03, 21.txt) | E: archived closed anonymous SliverOfOcean discussion, removal, dissent. No full community constitution. |
+| C03 | B [Sky Islands dark purple, Moon](https://rw-collection-index.github.io/SI_chat3/LttM/) (IT-05) | E: private exchange about Erratic Pulse, confidentiality, humor, disagreement. Reported claims not verified personal identities for all recipients. |
+| C04 | D [SI2 pink 3](https://rw-collection-index.github.io/Chatlog_SI2/broadcast/) (chatlog_si2) | E: anonymous RefugeUponThreeJewels group debates purpose after disappearance; informal tone. |
+| C05 | D [SI3 pink 4](https://rw-collection-index.github.io/Chatlog_SI3/broadcast/) and [SI5 pink 6](https://rw-collection-index.github.io/Chatlog_SI5/broadcast/) | E: Omensgate participants exchange colony recollections and a dust anecdote, react differently. Local testimony, not a universal culture. |
+| C06 | D [SI4 pink 5](https://rw-collection-index.github.io/Chatlog_SI4/broadcast/) | E: contested technical claims, invocation of empirical evidence, school terminology and peer criticism. U underlying technical truth. |
+| C07 | B [Sky Islands olive green, Moon](https://rw-collection-index.github.io/SI_chat4/LttM/) (IT-05) | E: local public appeal, failed contact, claimed seniority privilege. Scope specific to Moon. |
+| C08 | D [SI0 pink 1](https://rw-collection-index.github.io/Chatlog_SI0/broadcast/) and [SI1 pink 2](https://rw-collection-index.github.io/Chatlog_SI1/broadcast/) | E: corrupted outbound record, disabled incoming sources and rejected message. No universal network specs. |
+| C09 | D [Big Setback, gray 7](https://rw-collection-index.github.io/LP_6_PEB/broadcast-pre-FP/) (lp_6_peb, IT-09/19) | E: Suns recalls early contact with Pebbles, mentorship and rare administrative assignment. Developmental characterization is personal recollection. |
+| C10 | D [Sending Information, white 3](https://rw-collection-index.github.io/LP_2/broadcast-pre-FP/) | E: private discussion of pearl messenger, prior outcome and new risk. Not a guaranteed delivery mechanism. |
+| C11 | D [Attachment, white 5](https://rw-collection-index.github.io/LP_4/broadcast-pre-FP/) | E: Suns cares for creature beyond utility, NSH teases and withdraws threat to disclose. No universal affection norm. |
+| C12 | D [Communication, gray 8](https://rw-collection-index.github.io/LP_7_PEB/broadcast-pre-FP/) | E: discussion of one-way Mark, historical gesture language, puppet expression; speakers' technical claims scoped. |
+| C13 | D [Humiliated, gray 2](https://rw-collection-index.github.io/LP_1_PEB/broadcast-pre-FP/) and [Subterranean recorded exchange](https://yanwittmann.github.io/rw-collection-index/Chatlog_SB0/) (IT-19) | E: regret, friendship, attempted comfort, report of circulated images. S embarrassment; motive for leak conjectural. |
+| C14 | D [Metropolis deep green, Pebbles](https://rw-collection-index.github.io/LC/FP/) (H07) | E: construction record of rare adjacency and migration bridges, later concern. No standard social geography. |
+| C15 | D [Rivulet first encounter, Pebbles branch 4](https://rw-collection-index.github.io/FP_Dialogue_rivulet_First_encounter/FP-4/) (IT-13) | E: comfort in familiarity, describes Moon as friend, offers aid. Conditional scene, no global status. |
+| C16 | B [Exterior pale green, Moon](https://rw-collection-index.github.io/UW/LttM/) (H01) and [Shaded Citadel deep magenta, Moon](https://rw-collection-index.github.io/SH/LttM/) (H02) | E: specific civic argument and individual memorial; parental rhetoric and donation, Moon's ambivalence. No universal legal standing. |
+| C17 | D-dev [Prologue of the Spearmaster](https://rw-collection-index.github.io/DevComm_Prologue_Of_The_Spearmaster/broadcast/) (H20) | Creative intent: functional enough to converse, theorize, argue, gossip and joke after original purpose; does not document Creator-era social prevalence. |
+| C18 | D-dev [Into the Back Rooms and Secret Ending](https://rw-collection-index.github.io/DevComm_Into_the_Back_Rooms_and_Secret_Ending/broadcast/) (H28) | Commentary acknowledges music pearl and optional ending. No audio listened to, no assertion of all Iterators' aesthetic preferences. |
+| C19 | D [Return, gray 10](https://rw-collection-index.github.io/LP_9_PEB/broadcast-pre-FP/) | E: NSH anticipates network decay and investigates alternatives; prediction rather than universal terminal date. |
+| C20 | W [Ancient Urban toys, Spinning Top](https://rw-collection-index.github.io/Ghost_ST_AU2/spinning-top/) (H15/W-TOP) | E: personal recollection of a room and domestic objects. Not Iterator testimony, no universal timeline. |
+| C21 | W [Gold pearl, Pearl Reader](https://rw-collection-index.github.io/CC/PearlReader/) (W-PROJ) | Entry lists four image assets; not examined visually in this commission. Inherited library inspected stills; cannot identify social roles or infer continuity by similarity. |
+| C22 | B [Gold pearl, Moon](https://rw-collection-index.github.io/CC/LttM/) (IT-04) | E: Moon explains illicit self-destruction taboo material and hypothesizes the physical delivery rationale. No validated method; no transfer to W image entry. |
+
+## Inherited supporting references (not newly inspected as primary text)
+
+- IT-06: Suns/Pebbles private log and Saint Moon memento; inherited identity-and-purpose and chronology describe mandate, work groups, and approximate scale. No exact census or direct quotation here.
+- H42: variant readings of Sliver's reported status; preserve both as in existing continuity reference.
+- H09/H10/H11, H14–H16, M-01/M-04: inherited Creator art, ascetic texts and metaphysics summaries; no new universal claims.
+- Existing Daszombes register: prior commission examined video descriptions, not captions or audiovisual material. No new viewing or claimed transcript access.
+
+## Negative findings and accessibility
+
+Attempts to retrieve SI_chat1 and SI_chat2 at guessed Moon routes and LP_2/LP_4 at unsuffixed broadcast routes failed. The latter two were recovered via their explicit pre-FP routes (C10/C11). No claim to have read the unavailable SI variants; use inherited IT-05/06 conservatively. No full playthrough, audio, animation, hidden scripts, full video or exact build verification. No independent direct Creator-era network census, formal charter, standard commissioning sequence, universal etiquette or comprehensive Watcher Iterator society transcript was located in this bounded sample. Community fan fiction/analysis returned in discovery was not used as evidence. No extrapolation is promoted to canon by repetition. O material is explicitly designed to supply gameplay possibilities under the source lane and established constraints; it cannot settle U questions.

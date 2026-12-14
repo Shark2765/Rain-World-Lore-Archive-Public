@@ -1,0 +1,24 @@
+# Flora, fungi and unclassified materials
+
+**B/D evidence** is mostly Moon's item testimony via [BIO-MOON and BIO-MOON-CODE](../../source-register.md#02a-biological-evidence). Common and internal names are identifiers, not lineages. Unless specified, growing conditions, life-cycle rates, domestication and exact regional provenance are unknown.
+
+| Organism/item | Supported characteristics and adaptations | Limits or practical significance |
+| --- | --- | --- |
+| Blue Fruit / Dangle Fruit (B) | Moon identifies an **insect pupa**, not a botanical fruit (26). | Links a commonly encountered food to a life stage; the adult and cycle season are unidentified. |
+| Bubble Fruit / WaterNut (B) | Called an edible plant directly in Moon's dialogue routing. | Does not establish shared anatomy or lineage with Bubble Weed. |
+| Bubble Weed / Bubble Grass (B) | Plant with pressurized air held in bladders, according to a Moon who says she doesn't know recent flora well (53). | Gas storage is distinct from generation or replenishment, and from indefinite underwater support. |
+| Spore Puff (B) | Identified as a fungal structure dispersing spores when the built-up pressure is released (29). | No established mature habitat, fruiting schedule or general toxicity; Rain Deer attraction from observational evidence is a distinct relation. |
+| Slime Mold (B) | Moon calls the orange material a plasmodium, and says she doesn't eat it (34). | That's not a complete diet for other animals or proof of same lineage as a real slime mold. |
+| Flashbang and Cherrybomb (B) | Moon calls the former a luminous part of unidentified plant, and recognizes bursting nuts of the latter (27, 33). | Shipped disturbance events establish a cue, not ecological function, toxin or universal response. |
+| Karma Flower / Wheel Flower (B) | Moon calls it hallucinogenic and recounts ritual practice and a belief about contact/enlightenment (25). | Distinguish testimony about an organism from how an encounter manifests or an argument about recurrence. |
+| Mushroom and lantern materials (B/D) | Moon warns against too much of one mushroom (32). She tentatively describes lantern shell and glowing coating (31), in Saint variant describes added warm material (31-saint). | No specific pharmacology or secure insect origin for every lantern; material use can differ across eras. |
+| Worm grass (B/D) | Stationary, restraining hazard to smaller travelers in farming zones; deer route and flooded bypass distinguish access patterns [E-DEER, FAUNA-OBS]. | A plant-like silhouette and predatory gameplay do not establish feeding chemistry, control by Iterators or exact habitat range. |
+| Lilypuck (D) | Organic underground equipment light, cable-like roots sharp when broken, and Moon's hypothesis that it spread beyond its original use (117) [BIO-FLITEM]. | An engineered use is better evidenced than origin, wiring, propagation or ecology. An idle light could still be a living artifact or colonist. |
+| Glow Weed (D) | Edible glowing air-bearing structure (118); Moon thinks Scavengers may like it. | Her suggestion is not observed trading/diet or proof of relationship to Bubble Weed. |
+| Gooieduck (D) | Moon recognizes an old dangling mold with strong-smelling spores (114). | Not a measured predator repellent, toxic cloud or alternate form of Spore Puff. |
+| Dandelion Peach (D) | Feathery plant and sticky sac; Moon proposes release when disturbed and nourishment of establishment by the sac (122). | Her mechanism is explicitly interpretive. Suitable establishment conditions or growth are not demonstrated. |
+| Frozen seed-bearing material (D, Saint) | Moon identifies apparent internal ice damage and is skeptical of germination (167). | Local reproductive failure can occur even when material is found; no global plant extinction or permanent dormancy rule. |
+| Garbage Wastes vegetation (D) | Commentary links plant color to local co-dependence with communities that originated in waste facilities [E-BIO]. | A local change, not a confirmed inherited adaptation; acid defense is explicitly speculative. |
+| Nested Void-containing specimen (D) | Moon reports tightly arranged membranes and an unusual balance of material loss and cellular growth [BIO-CAPSULE]. | Origin, taxon, designed function, stability and safe preservation unknown. This is an anomalous specimen, not a real or fictional practical method. |
+
+**Use in later design:** An Iterator may distinguish original installation, living colonist, stored resource, offspring-bearing stage, and exposure after abandonment without identifying a complete life cycle. Density, health or viability may vary even in a well-known habitat. Batnip and Popcorn Plant lack deeper direct item-side evidence in this pass. Watcher botanical additions are [version-specific](the-watcher.md).

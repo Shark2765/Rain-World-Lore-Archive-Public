@@ -1,0 +1,47 @@
+# Domestic life, arts and cultural expression
+
+**Expanded reference:** [Expanded daily life](../../transcript-expansion/ancients/daily-life.md) and [belief and expression](../../transcript-expansion/ancients/belief-and-expression.md) add documentary cultural detail and distinguish evidence from local extrapolation.
+
+## Anchors and boundaries
+**E (C02):** A memorial includes family roles, debate as a youthful team activity, a good meal and a small visual memory of old age. A public figure is praised for artistic, martial and fashion distinctions as well as spiritual and political service. Such a document is self-presenting; it neither establishes typical wealth nor the reproductive anatomy of the people named.
+**E (C03):** Moon describes face covering as a historical spiritual custom that developed into ornate personal expression; monks worked bone plaster and later automated production retained some old temple sites. This is a historical account, not a requirement to always wear a mask.
+**E (C05):** Nectar shipment acknowledgement suggests formal courtesy even in ordinary commerce. **E (C08):** Hymns and metaphoric scripture survive in an archive with linguistic dynasty terminology. **E (C11):** Modular living blocks have different shells and uses, including dwellings and worker rests.
+
+**13E variant clarification:** C08 is Downpour Pebbles's `14-artificer.txt` hymn reading. Base Moon's `14.txt` difficult verse, including her conjecture about delegation, has the separate shared pointer H11-B (`13A/SC-M02`, `13D/HMC01`). Compare [language and expression](../historical-material-culture/language-and-expression.md) without combining the speakers' accounts into one complete text or an established chronology.
+**E (C06–C07, Watcher):** A remembered room has toys and scroll shelves; multiple parents and crechemates are named as relations in another encounter. A literary scroll depicts courtly attraction, solitude, ornament, bodily sensation and unmasking (C13). Do not infer universal courtship, family structure, anatomy or shared chronology. **I:** The contrast between renunciation and pleasure is part of the cultural texture; neither is a deviation from an otherwise uniform society.
+
+## Domestic repertoire (R)
+Select practices that follow material conditions and existing relationships. Not every household needs a ritual.
+| Domain | Possibilities | What makes the practice local |
+|---|---|---|
+| Household and kinship | Multi-adult household; siblings sharing quarters; single caregiver and apprentice; extended House relations; communal creche when continuity permits | Local residence pattern, childcare obligation, inheritance and trust; don't infer biological relation from title |
+| Friendship and hospitality | Make room at a viewing recess; offer a portion of nectar; lend a scroll or ornament; take a familiar visitor along a sheltered passage | Scarcity changes hospitality; a friend's invitation may bypass formality, not legal access restrictions |
+| Childhood and schooling | Spinning toys; recitation games; mock debates; copying marks; supervised craft; lessons about how an Iterator's body differs from its puppet | Access, educational patronage, languages, available safe space; children need not be precocious sages |
+| Leisure | Debate as team sport; competitive ornament making; recitals, quiet listening, pattern puzzles, observing cloud breaks, trading stories of vanished places | Different occupations and ages; let participants be bored, bad at games, or unwilling to perform |
+| Food and comfort | Shared beverage portions; coveted prepared meal of unspecified ingredients; arguments over table seating; private preference for a certain texture or temperature | Avoid inventing a species diet or ritual fasting schedule. A character may simply be hungry or enjoy a taste |
+| Appearance | Plain work mask, ornate public mask, repaired inherited mask, ear-wire ornament where lane permits, weatherproof wraps and soft indoor layers | Garments and materials are local inventions except the attested mask tradition and literary jewelry; unmasking need not signal intimacy everywhere |
+| Celebrations and mourning | Apprentice recognition; first public speech; reopening a communal passage; departure farewell; private remembrance; remembrance of something small in a memory archive | Timing, degree of public participation and status vary. Departures may be celebrated, grieved or quietly ignored |
+| Aging and loss | Reduced public duties; older speaker mentoring a novice; friends disagreeing over when to depart; a room shared with someone no longer there | No fixed lifespan, inheritance rule or proven return after death; distinguish ordinary bereavement and ascension claims |
+| Ordinary ambitions | Win a debate, be a better sculptor, gain private space, reconcile with a friend, see the surface, obtain a trustworthy repair, decline a family office | Some goals matter only to that person and need never become a plot |
+
+A kin term need not map to a modern nuclear family. Do not treat a House as the household itself. Formal title, relationship, occupation and belief are different attributes. Use a concrete object to show attachment: a mask strap repaired three times, a shelf kept empty for a departed friend, an old debate trophy turned into a toy.
+
+## Spaces, art and artifacts
+**R unless explicitly sourced:** Creator architecture can juxtapose old masonry and newer cells with organic shell contours. Choose a place's date and subsequent reuse before adding details. An old temple's stone threshold may be retained inside an automated factory (C03 supports reuse, not this particular threshold). A communal passage may carry a layered relief commemorating construction, individual maker marks, a household's scratched correction to a formal inscription, or a surviving empty display niche. A painted band can designate residence, affiliation or a remembered route locally; avoid inventing a universally decipherable glyph system.
+
+Art need not be devotional: a mask maker might deliberately exaggerate a rival's style; a private miniature might depict mundane weather; a relief can be appreciated for workmanship long after its dedication is forgotten. Some works may be collaboratively made and periodically altered; others preserved with evidence of many owners. A ritual mask can be carefully plain and an ordinary garment extravagantly patterned. Do not claim specific mural iconography, sculpture techniques, pigments, musical instruments or official language translations from these examples.
+
+Literary possibilities include verse riddles, instructional analogies, competing commentaries, formal tributes, comic imitations of correspondence, personal letters, serialized courtly narratives (Watcher literary evidence), and copied recollections. **R:** call-and-response recital, tapping a rhythm against a mask case, or a recorded performance in an archive. Hymns are attested, but their performance, tuning and instruments are not established. A stored qualia memory and an ordinary written record are not the same medium. A later Iterator may understand a panel's wording but not why the neighbors laughed at it.
+
+## Naming and address
+**E:** Source examples include Four Cabinets, Eleven Hatchets (monk); Seventeen Axes, Fifteen Spoked Wheel (memorial); Eight Suns-Countless Leaves (letter); House of Braids, House of Six Wagons, Winged Opinions, Side House, Congregation of Balanced Ambiguity (C02–C05, C08). These examples are not an exhaustive language grammar. Preserve exact source names where used, but do not populate a generated community with canonical figures merely because the names are available.
+**R generation palette:**
+- Numbered material pair: Three Cups, One Unfinished Handle; Four Rings, Nine Slender Reeds. Vary number, object, punctuation and rhythm, not just randomly swap nouns.
+- Single evocative or compressed form: Folded Reed; Slate-in-Rain; Under Amber Glass; Tern. These are extrapolations, not confirmed Creator naming forms. Use sparingly where local naming convention supports them.
+- Longer image or relationship: A Thread Across Still Water; Seven Vessels-Without a Lid; The Window Before Morning. Do not make every Creator sound like an Iterator. Preserve recognizable short references (Thread, Seven Vessels, Window) as nicknames only if locally appropriate.
+- House / collective: House of Knotted Reeds; The Inner Sill; Three Steps Fellowship. Opinion group: Open Vessels; Second Reading. Congregation: Congregation of the Unclosed Hand. Technical / civic places: Lower Sill, Clearwater Landing, East Sleeve Archive; formal name and mundane nickname may differ.
+- Artifacts: A Left-Hand Recital, The Missing Cup, Flight of Empty Bells; plain names for ordinary things are also appropriate.
+
+Titles can combine House, locally recognized office, a title of learning or ceremonial distinction. Avoid assigning titles at random: someone holding an office must have a basis and actual responsibilities. Public letter salutations can be elaborate, clipped at a busy station, teasing in a private household, or deliberately formal in a quarrel. Do not use typographic quirks or long titles in every line. A familiar colleague using a short name can reveal a relationship without narration.
+
+**U:** The sources do not resolve names at birth, naming changes, pronunciation, written script mapping, gender, family law, culinary taxonomy, music practice, holidays or universal life stages. Do not establish them as canon.
