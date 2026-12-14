@@ -7,6 +7,7 @@ An unofficial fan reference for Rain World roleplaying and worldbuilding. **Cont
 - [Creative expansion](lore/creative-expansion/README.md): optional inventions, disciplines, and original setting material.
 - [Source register](lore/source-register.md) and [video source index](lore/transcript-expansion/transcript-index.md): published references, evidence status, and timestamps where available.
 - [Research synthesis](lore/integration-la-05-13.md): cognition, civic life, recurrence, and other research additions.
+- [LA-14 — Iterator interface architecture (submitted research)](lore/technology/iterator-interfaces/README.md): puppets, chambers, Overseers, Inspectors, and engineering models.
 
 The archive distinguishes observed game material, supported inference, competing interpretations, and optional original material. A theory or original addition is not canon merely because it appears here.
 

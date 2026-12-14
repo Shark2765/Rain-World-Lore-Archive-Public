@@ -5,6 +5,7 @@ Start with [claim labels and retrieval rules](README.md). Identify campaign time
 | Need | Read |
 | --- | --- |
 | What an Iterator is, construction and purpose | [Identity and purpose](iterators/identity-and-purpose.md) |
+| Puppet anatomy, chamber construction, Overseers, Inspectors and interface design | [LA-14 interface architecture — submitted research](technology/iterator-interfaces/README.md) |
 | Water, coolant uncertainty, power, pumping, rails, sensing, gravity, access, maintenance | [Architecture and infrastructure](iterators/architecture-and-infrastructure.md) |
 | Neurons, archival media, simulations, cognition and erased or inaccessible memory | [Computation and memory](iterators/computation-and-memory.md) |
 | What can be done, biological taboos, modes of constraint | [Capabilities and restrictions](iterators/capabilities-and-restrictions.md) |
