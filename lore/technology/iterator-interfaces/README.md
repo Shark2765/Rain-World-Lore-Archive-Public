@@ -17,6 +17,7 @@ Overseers and Inspectors also warrant a positive technological account. Both pre
 | What is physical in an Overseer, how does it relocate, and what can it do? | [Overseer anatomy, technology and functionality](overseers.md) |
 | What are an Inspector's heads, filaments, manipulative structures and service roles? | [Inspector anatomy, technology and behavior](inspectors.md) |
 | Which shared engineering models explain several observations, and what would distinguish them? | [Comparative technological synthesis](comparative-synthesis.md) |
+| What creative engineering models have already been proposed for LA-14B? | [Prior creative models — Task-mode foundations](prior-creative-models.md) |
 | How should this affect character creation, capability interpretation and ordinary portrayal? | [Implications for The Great Cycle](great-cycle-implications.md) |
 | What was directly inspected, and how should evidence be used? | [Research method and source guide](sources-and-method.md), plus each anatomical document's source ledger |
 | Which earlier archive passages need changes? | [Integration handoff](integration-handoff.md) |
