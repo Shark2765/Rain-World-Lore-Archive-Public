@@ -5,7 +5,7 @@ Start with [claim labels and retrieval rules](README.md). Identify campaign time
 | Need | Read |
 | --- | --- |
 | What an Iterator is, construction and purpose | [Identity and purpose](iterators/identity-and-purpose.md) |
-| Puppet anatomy, chamber construction, Overseers, Inspectors and interface design | [LA-14 interface architecture — submitted research](technology/iterator-interfaces/README.md) |
+| Puppet anatomy, chamber construction, Overseers, Inspectors and interface design | [LA-14 interface architecture](technology/iterator-interfaces/README.md) |
 | Water, coolant uncertainty, power, pumping, rails, sensing, gravity, access, maintenance | [Architecture and infrastructure](iterators/architecture-and-infrastructure.md) |
 | Neurons, archival media, simulations, cognition and erased or inaccessible memory | [Computation and memory](iterators/computation-and-memory.md) |
 | What can be done, biological taboos, modes of constraint | [Capabilities and restrictions](iterators/capabilities-and-restrictions.md) |
@@ -35,13 +35,15 @@ Start with [claim labels and retrieval rules](README.md). Identify campaign time
 
 Use the [transcript expansion](transcript-expansion/README.md), [searchable topic map](transcript-expansion/topic-map.md), [24-transcript coverage ledger](transcript-expansion/transcript-index.md) and [cross-domain reconciliation](transcript-expansion/reconciliation.md). The [GM reference](../gm-reference/README.md) is the active portrayal entry point. Inherited implementation handoffs are historical, not instructions to use the old game.
 
-## Creative subject routes (LA-02)
+## Creative subject routes (LA-02 and LA-14B)
 
 | Intended new capability | Read |
 | --- | --- |
 | New theory, formal proof, discovery, scientific field or research culture | [Scientific frontiers](creative-expansion/scientific-frontiers/README.md) |
 | New instrument, fabrication technique, machine, infrastructure or installation expansion | [Engineering and invention](creative-expansion/engineering-invention/README.md) |
 | New organism, living material, sensory/computational extension or complex living system | [Biological engineering](creative-expansion/biological-engineering/README.md) |
+
+Bio-photonic fields, solid-surface transit, mycelial computation, remote embodiment and Iterator-origin technology: [LA-14B Iterator engineering](creative-expansion/iterator-engineering/README.md).
 
 See [creative expansion](creative-expansion/README.md) for cross-domain distinctions and optional premises. These routes supplement established lore; they do not supersede its source classifications.
 

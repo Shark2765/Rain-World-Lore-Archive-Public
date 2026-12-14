@@ -2,6 +2,8 @@
 
 Start with [identity and purpose](../lore/iterators/identity-and-purpose.md) and [A's subject index](../lore/transcript-expansion/iterators/README.md). These are people embodied in distributed living and manufactured systems. Do not use the puppet as the entirety of the player character or assume that losing sight of the puppet makes the surrounding installation unknowable.
 
+**Ordinary interface baseline:** [LA-14](../lore/technology/iterator-interfaces/README.md) supports a recognizable humanoid tethered puppet, regular modular chamber and established remote observer functions. Begin with familiar equipment and aesthetic variation; distinguish damage from experimental departures. Inspectors are D internal service organisms with protective, manipulative and communication roles. An ordinary capability need not be reinvented because its microscopic physics is unspecified.
+
 ## Whole-body perspective
 
 - **Body and services:** [anatomy and services](../lore/transcript-expansion/iterators/anatomy-and-services.md), [architecture](../lore/iterators/architecture-and-infrastructure.md), [physiology and circulation](../lore/biology/iterator-physiology/physiology-and-circulation.md). A healthy installation may register flow, vibration, temperature, chemical conditions, local activity and changes in its components while the puppet speaks. Give sensations the weight of bodily experience, not merely a report from a remote machine. Match the actual functioning senses and instruments; a named room or decorative projection does not establish its exact function or omniscient awareness.

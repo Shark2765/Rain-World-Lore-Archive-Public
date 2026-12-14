@@ -40,3 +40,7 @@ Use the [creative library](creative-expansion/README.md) for original scientific
 - LA-11: [Warfare and cyclic conflict](civilization/warfare-and-cyclic-conflict/README.md)
 - LA-12: [Void Fluid and exotic physics](science/void-fluid-and-exotic-physics/README.md)
 - LA-13: [Iterator Cycle participation](metaphysics/iterator-cycle-status/README.md)
+
+## Iterator interfaces and engineering (LA-14 / LA-14B)
+
+[LA-14](technology/iterator-interfaces/README.md) establishes the ordinary puppet/chamber design family and evidence for Overseer and Inspector capabilities. [LA-14B](creative-expansion/iterator-engineering/README.md) develops original engineering disciplines, inventions and competing technological histories. Its models are optional campaign premises, not added canon.

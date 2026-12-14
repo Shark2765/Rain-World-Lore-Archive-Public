@@ -1,6 +1,6 @@
 # LA-14 — Prior creative models for technological expansion
 
-**Status:** Inherited creative proposals for LA-14B, not an accepted canon finding or a new evidence-acquisition commission.
+**Status:** Historical creative foundations, developed further in [LA-14B](../../creative-expansion/iterator-engineering/README.md). Retained for provenance; not a canon finding.
 
 **Provenance:** Supervisory digest of Gemini 4 Neon (Task mode), *LA-14: Iterator Interface Architecture, Overseers and Inspectors*, a 17-page independent research dossier supplied for comparison with the primary LA-14 research. Relevant original sections and printed page numbers are identified below. The original dossier is not reproduced or distributed here.
 

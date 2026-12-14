@@ -5,6 +5,7 @@ This is a selective setting reference, not a campaign prompt, rules engine or pr
 | If the scene concerns… | Start here |
 | --- | --- |
 | A newly commissioned, working, socializing, damaged or remote Iterator | [Iterator portrayal](iterators.md) |
+| Puppet or chamber design, Overseers, Inspectors, experimental interface technology | [LA-14 interface reference](../lore/technology/iterator-interfaces/README.md); [LA-14B engineering](../lore/creative-expansion/iterator-engineering/README.md) for original models |
 | Ancient people, ordinary institutions, places, creature encounters and local change | [People and places](people-and-places.md) |
 | A new idea, an investigation, biological engineering, building or repairing an unfamiliar thing | [Inquiry and invention](inquiry-and-invention.md) |
 | Earlier/later events, B/D/W variants, extraordinary encounters, uncertain lore and spoilers | [Continuity and knowledge](continuity-and-knowledge.md) |

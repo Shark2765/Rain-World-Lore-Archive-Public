@@ -1,6 +1,6 @@
 # LA-14 — Iterator Interface Architecture, Overseers and Inspectors
 
-**Independent research commission; submitted for supervisory review.** Prepared 2026-12-14 from archive baseline `e8345f2005da76a6722a85b5f36e750a870f038b`. Branch: `commission/la-14-iterator-interfaces`. Contains base-game and Downpour spoilers. This is setting research and creative development for **Rain World: The Great Cycle**, not an implementation or rules change.
+**Independent research commission; accepted for archival integration with its original evidence boundaries.** Prepared 2026-12-14 from archive baseline `e8345f2005da76a6722a85b5f36e750a870f038b`. Branch: `commission/la-14-iterator-interfaces`. Contains base-game and Downpour spoilers. This is setting research and creative development for **Rain World: The Great Cycle**, not an implementation or rules change.
 
 ## Principal finding
 
@@ -17,7 +17,8 @@ Overseers and Inspectors also warrant a positive technological account. Both pre
 | What is physical in an Overseer, how does it relocate, and what can it do? | [Overseer anatomy, technology and functionality](overseers.md) |
 | What are an Inspector's heads, filaments, manipulative structures and service roles? | [Inspector anatomy, technology and behavior](inspectors.md) |
 | Which shared engineering models explain several observations, and what would distinguish them? | [Comparative technological synthesis](comparative-synthesis.md) |
-| What creative engineering models have already been proposed for LA-14B? | [Prior creative models — Task-mode foundations](prior-creative-models.md) |
+| What prior creative models were proposed by the independent Task-mode contributor? | [Prior creative models](prior-creative-models.md) |
+| What developed fictional physics, disciplines and inventions follow? | [LA-14B — Iterator engineering](../../creative-expansion/iterator-engineering/README.md) |
 | How should this affect character creation, capability interpretation and ordinary portrayal? | [Implications for The Great Cycle](great-cycle-implications.md) |
 | What was directly inspected, and how should evidence be used? | [Research method and source guide](sources-and-method.md), plus each anatomical document's source ledger |
 | Which earlier archive passages need changes? | [Integration handoff](integration-handoff.md) |
@@ -56,3 +57,5 @@ Start technical narration from observable function. An Overseer can provide a vi
 ## Review state and boundaries
 
 The commission is complete as a research package when the linked documents and their ledgers are present. Outstanding unknowns inside them are findings, not an instruction to restart broad research. The handoff proposes bounded corrections and supplies replacement wording where the older reference is misleading. No Great Cycle mechanics, executable systems, campaign records or source transcripts are changed. Supervisory acceptance and any merge into main remain separate from this branch publication.
+
+**Integration status:** accepted as the primary interface evidence reference. The original handoff and source-inspection limitations are retained as historical records; subsequent creative development belongs to LA-14B. See the [integration disposition](integration-disposition.md).
