@@ -4,6 +4,8 @@ Start with [identity and purpose](../lore/iterators/identity-and-purpose.md) and
 
 **Ordinary interface baseline:** [LA-14](../lore/technology/iterator-interfaces/README.md) supports a recognizable humanoid tethered puppet, regular modular chamber and established remote observer functions. Begin with familiar equipment and aesthetic variation; distinguish damage from experimental departures. Inspectors are D internal service organisms with protective, manipulative and communication roles. An ordinary capability need not be reinvented because its microscopic physics is unspecified.
 
+For *The Great Cycle*, the [owner’s ordinary cognition direction](../lore/creative-expansion/la-15b-cognition-and-computational-science/architectures-of-mind-and-attention.md) allows simultaneous conscious work, focal attention, specialized thought and felt changes across one body at different tempos. A busy correspondent can be genuinely present. Conversation length alone tells a visitor little about mental capacity.
+
 ## Whole-body perspective
 
 - **Body and services:** [anatomy and services](../lore/transcript-expansion/iterators/anatomy-and-services.md), [architecture](../lore/iterators/architecture-and-infrastructure.md), [physiology and circulation](../lore/biology/iterator-physiology/physiology-and-circulation.md). A healthy installation may register flow, vibration, temperature, chemical conditions, local activity and changes in its components while the puppet speaks. Give sensations the weight of bodily experience, not merely a report from a remote machine. Match the actual functioning senses and instruments; a named room or decorative projection does not establish its exact function or omniscient awareness.

@@ -1,6 +1,8 @@
-# LA-02 — Science, engineering and creative expansion
+# Creative expansion — science, engineering, society and the Cycle
 
 This optional creative library supplements the [standalone GM reference](../../gm-reference/README.md) and the [LA-01 evidence-based expansion](../transcript-expansion/README.md). It is not additional canon, a mandatory technology tree, a fixed cosmology, or a set of powers automatically possessed by a character. Choose local premises appropriate to the era, continuity, resources, people and the player's actual intentions. Established original successes remain real and usable within their demonstrated conditions.
+
+[Grand Creative Expansion reading guide](la-15-integration.md) · [Source records](la-15-sources.md) · [Open setting decisions](la-15-setting-handoff.md)
 
 | Player intention | Start here |
 | --- | --- |
@@ -8,8 +10,16 @@ This optional creative library supplements the [standalone GM reference](../../g
 | Invent or manufacture a device, develop new material technology, build or extend an installation, undertake a large infrastructure project | [Engineering and invention (LA-02B)](engineering-invention/README.md) |
 | Design a novel organism, living material, computational tissue, artificial embodiment or living facility | [Biological engineering (LA-02C)](biological-engineering/README.md) |
 | Develop bio-photonic fields, mycelial networks, remote bodies, extraordinary transit or Iterator-origin technology | [Iterator engineering (LA-14B)](iterator-engineering/README.md) |
+| Build a district, repair a load-bearing leg or expand an Iterator | [Superstructures and industrial engineering (LA-15A)](la-15a-superstructures-and-industrial-engineering/README.md) |
+| Sustain parallel attention, restore memory or design a new mind | [Cognition and computational science (LA-15B)](la-15b-cognition-and-computational-science/README.md) |
+| Grow a living facility, restore a habitat or treat damage | [Living engineering and ecology (LA-15C)](la-15c-living-engineering-and-ecology/README.md) |
+| Explain gravity, transform fuel or invent a transport system | [Fundamental and exotic physics (LA-15D)](la-15d-fundamental-and-exotic-physics/README.md) |
+| Survey a planet, predict storms or look beyond familiar regions | [Planetary and environmental sciences (LA-15E)](la-15e-planetary-and-environmental-sciences/README.md) |
+| Portray a household, dissenting tradition or Iterator artwork | [Civilization and cultural development (LA-15F)](la-15f-civilization-and-cultural-development/README.md) |
+| Negotiate a charter, finance works or govern a shared resource | [Political and economic development (LA-15G)](la-15g-political-and-economic-development/README.md) |
+| Investigate recurrence, personhood or solutions to the Great Problem | [Metaphysical sciences (LA-15H)](la-15h-metaphysical-sciences/README.md) |
 
-## Combining domains
+## Combining the original LA-02 domains
 
 - A owns scientific models, evidence and discovery. B owns physical realization, manufacturing and apparatus. C owns fictional organism architectures, living offices, development and care. A hybrid project may draw from all three, but does not require reading every library.
 - A's [registered boundaries](scientific-frontiers/theories-and-frontiers.md#t03--registered-boundaries) can inform precision measurement and construction in [B's field devices](engineering-invention/original-technologies.md#2-energy-and-field-engineering). A's restricted disturbance transfer law and B's optional finite loading coupling are distinct proposed effects. Select and reconcile local mechanisms only when needed; neither establishes canonical rarefaction physics.

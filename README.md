@@ -9,6 +9,7 @@ An unofficial fan reference for Rain World roleplaying and worldbuilding. **Cont
 - [Research synthesis](lore/integration-la-05-13.md): cognition, civic life, recurrence, and other research additions.
 - [LA-14 — Iterator interface architecture](lore/technology/iterator-interfaces/README.md): puppets, chambers, Overseers, Inspectors, and engineering models.
 - [LA-14B — Iterator engineering](lore/creative-expansion/iterator-engineering/README.md): optional bio-photonic physics, mycelial systems, original inventions and competing technological histories.
+- [Grand Creative Expansion (LA-15)](lore/creative-expansion/la-15-integration.md) covers building, minds, ecology, physics, exploration, cultures, government and the Cycle. See the [commission records](lore/creative-expansion/la-15-sources.md).
 
 The archive distinguishes observed game material, supported inference, competing interpretations, and optional original material. A theory or original addition is not canon merely because it appears here.
 

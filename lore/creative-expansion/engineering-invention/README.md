@@ -40,3 +40,5 @@ These are local design choices and candidate creative affordances, not canon cla
 - [Continuity reconciliation](../../transcript-expansion/reconciliation.md) scopes the Bell and Stardust records; [Watcher interpretations](../../transcript-expansion/continuity/watcher-interpretations.md) preserves rival models.
 
 A owns the creative development of underlying science and discovery programs. C owns new organisms and living biological architectures. B uses biological parts as functional subsystems and science as a conditional design premise. No sibling draft is necessary to use these pages; the integration handoff suggests links once those domains have been accepted.
+
+**Optional LA-15 development.** For production beyond a single shop, see [industrial chains](../la-15a-superstructures-and-industrial-engineering/materials-manufacturing-and-industrial-economy.md) and [sponsorship](../la-15g-political-and-economic-development/iterator-commissioning-and-sponsorship.md).

@@ -28,3 +28,5 @@ For deeper evidence on tissue, water flow, chemistry, support functions and the 
 ## RPG relevance
 
 Model dependencies first, not invented temperatures or specifications. Intake shortage can show up as worse processing, then circulation and structural risk; a recovery may need a clear route, usable power connection, compatible component and someone who can reach it. Keep energy, water, structural seals, direct control and external feedback separable. Sources support maintenance visits, inspection, relay deployment, surveys, civic coordination and assistance from mobile life. They do not authorize a universal parts list, numeric performance budget, or a standardized can blueprint.
+
+**Optional LA-15 development.** Compare [structural traditions](../creative-expansion/la-15a-superstructures-and-industrial-engineering/construction-traditions-and-superstructure-design.md) and [plant services](../creative-expansion/la-15a-superstructures-and-industrial-engineering/energy-utilities-and-operational-engineering.md) when deciding which part of a facility can be renewed while occupied.

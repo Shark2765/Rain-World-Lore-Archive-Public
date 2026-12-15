@@ -115,3 +115,5 @@ Long-range radio/broadcast arrays suffer from atmospheric storm attenuation and 
 ### D. Symbiotic Civic-Neural Prosthetics & Translator Relays
 
 Adapting the optro-synaptic coupler to interface non-invasively with Ancient sensory apparel (masks, headbands, or Citizen ID Drones) allows mortal researchers to perceive mycelial telemetry directly—experiencing structural vibrations, chemical gradients, or Iterator-compiled diagrams as intuitive visual/tactile overlays without permanent surgical alteration.
+
+**Optional LA-15 development.** For an application of this substrate see [distributed computation](../la-15b-cognition-and-computational-science/computational-paradigms-and-information-science.md). A reliable channel alone cannot decide whose experience continues.

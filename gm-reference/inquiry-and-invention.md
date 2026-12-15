@@ -2,6 +2,10 @@
 
 Use this guide when a player proposes something not already in the archive. The goal is credible creative roleplaying, not a prescribed sequence of research tasks. The [science subject library](../lore/science/README.md) supplies domains and evidence, [A's scientific life](../lore/transcript-expansion/iterators/scientific-life.md) supplies intellectual culture, [D's Great Problem](../lore/transcript-expansion/metaphysics/great-problem.md) supplies competing mandates, and [E's technology](../lore/transcript-expansion/geography-technology/README.md) and [C's purposed life](../lore/transcript-expansion/ecology/purposed-life.md) supply material and biological context.
 
+## Following a result (LA-15)
+
+Use [worked discoveries](../lore/creative-expansion/la-15-integration.md) to decide what changes after success. A proven route may already carry freight, a charter may need revision and a community may stay after a solution to the Great Problem. Keep local ability separate from who knows how to reproduce it.
+
 ## Creative reference (LA-02)
 
 Open the relevant domain for substantive new fictional mechanisms, examples and completed achievements:

@@ -47,6 +47,21 @@ Bio-photonic fields, solid-surface transit, mycelial computation, remote embodim
 
 See [creative expansion](creative-expansion/README.md) for cross-domain distinctions and optional premises. These routes supplement established lore; they do not supersede its source classifications.
 
+## Creative subject routes (LA-15)
+
+| Question | Targeted reading |
+| --- | --- |
+| How does an installation rebuild itself? | [Industrial innovation](creative-expansion/la-15a-superstructures-and-industrial-engineering/iterator-self-modification-and-industrial-innovation.md) and [worked retrofits](creative-expansion/la-15a-superstructures-and-industrial-engineering/worked-projects-and-industrial-achievements.md) |
+| Can a mind revise a proof in parallel or recover knowledge? | [Original mathematics](creative-expansion/la-15b-cognition-and-computational-science/original-mathematics-and-scientific-computation.md) and [memory](creative-expansion/la-15b-cognition-and-computational-science/memory-knowledge-and-continuity.md) |
+| What keeps a living district healthy? | [Organisms](creative-expansion/la-15c-living-engineering-and-ecology/original-organisms-and-living-systems.md) and [maintenance](creative-expansion/la-15c-living-engineering-and-ecology/maintenance-pathology-and-resilience.md) |
+| Which measurement separates two physical models? | [Experimental physics](creative-expansion/la-15d-fundamental-and-exotic-physics/experimental-and-mathematical-physics.md) and [non-Void fields](creative-expansion/la-15d-fundamental-and-exotic-physics/void-rarefaction-and-non-void-fields.md) |
+| Is the rain local? What is visible beyond it? | [Weather and water](creative-expansion/la-15e-planetary-and-environmental-sciences/atmosphere-hydrology-and-climate.md) and [astronomy](creative-expansion/la-15e-planetary-and-environmental-sciences/astronomy-and-planetary-inquiry.md) |
+| How does belief affect daily and intellectual life? | [Traditions](creative-expansion/la-15f-civilization-and-cultural-development/ancient-cultural-traditions.md) and [debate](creative-expansion/la-15f-civilization-and-cultural-development/intellectual-culture-and-belief.md) |
+| Whose law holds when a sponsor fails? | [Political authority](creative-expansion/la-15g-political-and-economic-development/sovereignty-and-institutional-architectures.md) and [collective action](creative-expansion/la-15g-political-and-economic-development/law-diplomacy-and-collective-action.md) |
+| Can research change the experience of recurrence? | [Disciplines](creative-expansion/la-15h-metaphysical-sciences/metaphysical-research-disciplines.md) and [Great Problem horizons](creative-expansion/la-15h-metaphysical-sciences/great-problem-and-beyond.md) |
+
+[Cross-domain examples](creative-expansion/la-15-integration.md) · [Provenance](creative-expansion/la-15-sources.md)
+
 ## LA-04 — Citizen drones
 
 [Citizen ID Drones and Creator–Iterator authority](technology/citizen-id-drones/README.md): functions, conditional protection, city-specific recognition, direct communication, optional local governance and inhabited-era scenes. See its local source register for evidence boundaries.

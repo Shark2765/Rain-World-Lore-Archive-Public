@@ -4,6 +4,10 @@
 
 **Evidence policy:** [Index](https://rw-collection-index.github.io/) and [repository](https://github.com/rw-collection-index/rw-collection-index.github.io): transcribed/extracted official game data, conditional dialogue, lore notes and projections. Categorize each *claim* separately. The source can omit branches, merge variants, or have transcription/localization errors; exact game build is often not independently labeled. No mod subcorpus or unused scripts are evidence of canonical events. Study sample only; no wholesale archive or asset is committed. No direct live playthrough recorded in this commission.
 
+## Creative commissions (LA-15)
+
+The [package ledger and editorial record](creative-expansion/la-15-sources.md) links each contributor’s handoff and inherited sources. Preserve the commission prefix for local model IDs. An invented law or completed project can be true locally without changing the evidence classification of its inspiration.
+
 ## Cultural source registers
 
 The independent cultural libraries retain their original source IDs, claim labels, access dates and retrieval limits. Use the commission prefix in shared documents and generated records to disambiguate their local IDs.
